@@ -1,0 +1,82 @@
+Вариант 9, seed=39
+
+dz01-ai-code.py
+Инварианты и репрезентативные тесты
+  пустой: OK
+  один элемент: OK
+  два разных: OK
+  два равных: Мультимножества элементов различаются
+  все равны: Мультимножества элементов различаются
+  уже отсортированный: OK
+  обратно отсортированный: OK
+  отрицательные без дубликатов: OK
+  случайный с дубликатами и отрицательными: Мультимножества элементов различаются
+Сверка с sorted()
+  Расхождения с sorted(): 185/300
+  Кратчайший найденный: вход [-8, 5, -8], выход [-8, 5], эталон [-8, -8, 5]
+Замеры
+  random   n=   64      0.0279 мс
+  random   n=  128      0.0532 мс
+  random   n=  256      0.1063 мс
+  random   n=  512      0.2435 мс
+  random   n= 1024      0.4894 мс
+  random   n= 2048      1.1075 мс
+  random   n= 4096      2.3261 мс
+  random   n= 8192      5.5761 мс
+  sorted   n=   64      0.0665 мс
+  sorted   n=  128      0.2177 мс
+  sorted   n=  256      0.8790 мс
+  sorted   n=  512      3.1257 мс
+  sorted   n= 1024  RecursionError
+  sorted   n= 2048  RecursionError
+  sorted   n= 4096  RecursionError
+  sorted   n= 8192  RecursionError
+  reversed n=   64      0.0629 мс
+  reversed n=  128      0.2239 мс
+  reversed n=  256      0.8938 мс
+  reversed n=  512      3.1633 мс
+  reversed n= 1024  RecursionError
+  reversed n= 2048  RecursionError
+  reversed n= 4096  RecursionError
+  reversed n= 8192  RecursionError
+
+dz01-fixed-code.py
+Инварианты и репрезентативные тесты
+  пустой: OK
+  один элемент: OK
+  два разных: OK
+  два равных: OK
+  все равны: OK
+  уже отсортированный: OK
+  обратно отсортированный: OK
+  отрицательные без дубликатов: OK
+  случайный с дубликатами и отрицательными: OK
+Сверка с sorted()
+  Расхождения с sorted(): 0/300
+Замеры
+  random   n=   64      0.0346 мс
+  random   n=  128      0.0803 мс
+  random   n=  256      0.1702 мс
+  random   n=  512      0.3979 мс
+  random   n= 1024      0.9380 мс
+  random   n= 2048      1.9320 мс
+  random   n= 4096      4.1650 мс
+  random   n= 8192      9.1189 мс
+  sorted   n=   64      0.0369 мс
+  sorted   n=  128      0.0903 мс
+  sorted   n=  256      0.2258 мс
+  sorted   n=  512      0.6245 мс
+  sorted   n= 1024      1.7394 мс
+  sorted   n= 2048      4.5272 мс
+  sorted   n= 4096     10.8704 мс
+  sorted   n= 8192     25.9273 мс
+  reversed n=   64      0.0364 мс
+  reversed n=  128      0.0810 мс
+  reversed n=  256      0.1900 мс
+  reversed n=  512      0.4925 мс
+  reversed n= 1024      1.3151 мс
+  reversed n= 2048      3.5498 мс
+  reversed n= 4096      9.2793 мс
+  reversed n= 8192     22.5805 мс
+
+Результаты сохранены в /Users/kirill/Jupyter/02_projects/mtuci-algorithms-data-structures/dz01/reports
