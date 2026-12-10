@@ -1,0 +1,873 @@
+{
+  "variant": 9,
+  "seed": 39,
+  "n_rows": 100189,
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.10.7"
+  },
+  "settings": {
+    "window_seconds": 10.0,
+    "threshold": 20,
+    "event_types": [
+      "login",
+      "net_conn",
+      "exec"
+    ],
+    "signatures": [
+      "/tmp/.cache.bin",
+      "path=/etc/shadow",
+      "method=sudo-misconfig",
+      "path=/etc/cron.d/backdoor"
+    ],
+    "benchmark_warmups": 1,
+    "benchmark_repeats": 5
+  },
+  "verification": {
+    "frequency_matches_counter": true,
+    "frequency_bucket_count": 128,
+    "frequency_max_chain": 3
+  },
+  "frequencies": [
+    {
+      "process": "backup-agent",
+      "event_type": "exec",
+      "count": 3051
+    },
+    {
+      "process": "backup-agent",
+      "event_type": "file_read",
+      "count": 1845
+    },
+    {
+      "process": "backup-agent",
+      "event_type": "file_write",
+      "count": 1576
+    },
+    {
+      "process": "backup-agent",
+      "event_type": "login",
+      "count": 2027
+    },
+    {
+      "process": "backup-agent",
+      "event_type": "logout",
+      "count": 1698
+    },
+    {
+      "process": "backup-agent",
+      "event_type": "net_conn",
+      "count": 2264
+    },
+    {
+      "process": "backup-agent",
+      "event_type": "priv_esc",
+      "count": 138
+    },
+    {
+      "process": "bash",
+      "event_type": "exec",
+      "count": 3035
+    },
+    {
+      "process": "bash",
+      "event_type": "file_read",
+      "count": 1800
+    },
+    {
+      "process": "bash",
+      "event_type": "file_write",
+      "count": 1719
+    },
+    {
+      "process": "bash",
+      "event_type": "login",
+      "count": 1957
+    },
+    {
+      "process": "bash",
+      "event_type": "logout",
+      "count": 1679
+    },
+    {
+      "process": "bash",
+      "event_type": "net_conn",
+      "count": 2238
+    },
+    {
+      "process": "bash",
+      "event_type": "priv_esc",
+      "count": 102
+    },
+    {
+      "process": "cron",
+      "event_type": "exec",
+      "count": 2976
+    },
+    {
+      "process": "cron",
+      "event_type": "file_read",
+      "count": 1772
+    },
+    {
+      "process": "cron",
+      "event_type": "file_write",
+      "count": 1661
+    },
+    {
+      "process": "cron",
+      "event_type": "login",
+      "count": 1946
+    },
+    {
+      "process": "cron",
+      "event_type": "logout",
+      "count": 1781
+    },
+    {
+      "process": "cron",
+      "event_type": "net_conn",
+      "count": 2229
+    },
+    {
+      "process": "cron",
+      "event_type": "priv_esc",
+      "count": 112
+    },
+    {
+      "process": "nginx",
+      "event_type": "exec",
+      "count": 2980
+    },
+    {
+      "process": "nginx",
+      "event_type": "file_read",
+      "count": 1759
+    },
+    {
+      "process": "nginx",
+      "event_type": "file_write",
+      "count": 1650
+    },
+    {
+      "process": "nginx",
+      "event_type": "login",
+      "count": 1958
+    },
+    {
+      "process": "nginx",
+      "event_type": "logout",
+      "count": 1734
+    },
+    {
+      "process": "nginx",
+      "event_type": "net_conn",
+      "count": 2261
+    },
+    {
+      "process": "nginx",
+      "event_type": "priv_esc",
+      "count": 117
+    },
+    {
+      "process": "postgres",
+      "event_type": "exec",
+      "count": 2978
+    },
+    {
+      "process": "postgres",
+      "event_type": "file_read",
+      "count": 1704
+    },
+    {
+      "process": "postgres",
+      "event_type": "file_write",
+      "count": 1617
+    },
+    {
+      "process": "postgres",
+      "event_type": "login",
+      "count": 1922
+    },
+    {
+      "process": "postgres",
+      "event_type": "logout",
+      "count": 1706
+    },
+    {
+      "process": "postgres",
+      "event_type": "net_conn",
+      "count": 2172
+    },
+    {
+      "process": "postgres",
+      "event_type": "priv_esc",
+      "count": 122
+    },
+    {
+      "process": "python3",
+      "event_type": "exec",
+      "count": 3070
+    },
+    {
+      "process": "python3",
+      "event_type": "file_read",
+      "count": 1748
+    },
+    {
+      "process": "python3",
+      "event_type": "file_write",
+      "count": 1642
+    },
+    {
+      "process": "python3",
+      "event_type": "login",
+      "count": 2045
+    },
+    {
+      "process": "python3",
+      "event_type": "logout",
+      "count": 1819
+    },
+    {
+      "process": "python3",
+      "event_type": "net_conn",
+      "count": 2291
+    },
+    {
+      "process": "python3",
+      "event_type": "priv_esc",
+      "count": 137
+    },
+    {
+      "process": "sshd",
+      "event_type": "exec",
+      "count": 3020
+    },
+    {
+      "process": "sshd",
+      "event_type": "file_read",
+      "count": 1759
+    },
+    {
+      "process": "sshd",
+      "event_type": "file_write",
+      "count": 1571
+    },
+    {
+      "process": "sshd",
+      "event_type": "login",
+      "count": 2034
+    },
+    {
+      "process": "sshd",
+      "event_type": "logout",
+      "count": 1766
+    },
+    {
+      "process": "sshd",
+      "event_type": "net_conn",
+      "count": 2181
+    },
+    {
+      "process": "sshd",
+      "event_type": "priv_esc",
+      "count": 107
+    },
+    {
+      "process": "systemd",
+      "event_type": "exec",
+      "count": 3079
+    },
+    {
+      "process": "systemd",
+      "event_type": "file_read",
+      "count": 1787
+    },
+    {
+      "process": "systemd",
+      "event_type": "file_write",
+      "count": 1608
+    },
+    {
+      "process": "systemd",
+      "event_type": "login",
+      "count": 2060
+    },
+    {
+      "process": "systemd",
+      "event_type": "logout",
+      "count": 1756
+    },
+    {
+      "process": "systemd",
+      "event_type": "net_conn",
+      "count": 2306
+    },
+    {
+      "process": "systemd",
+      "event_type": "priv_esc",
+      "count": 117
+    }
+  ],
+  "burst_windows": [
+    {
+      "event_type": "net_conn",
+      "start_seconds": 1772530396.0,
+      "end_seconds": 1772530406.0,
+      "count": 60
+    },
+    {
+      "event_type": "net_conn",
+      "start_seconds": 1772530397.0,
+      "end_seconds": 1772530407.0,
+      "count": 55
+    },
+    {
+      "event_type": "net_conn",
+      "start_seconds": 1772530398.0,
+      "end_seconds": 1772530408.0,
+      "count": 53
+    },
+    {
+      "event_type": "net_conn",
+      "start_seconds": 1772530399.0,
+      "end_seconds": 1772530409.0,
+      "count": 44
+    },
+    {
+      "event_type": "net_conn",
+      "start_seconds": 1772530400.0,
+      "end_seconds": 1772530410.0,
+      "count": 39
+    },
+    {
+      "event_type": "net_conn",
+      "start_seconds": 1772530401.0,
+      "end_seconds": 1772530411.0,
+      "count": 33
+    },
+    {
+      "event_type": "net_conn",
+      "start_seconds": 1772530402.0,
+      "end_seconds": 1772530412.0,
+      "count": 24
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772419156.0,
+      "end_seconds": 1772419166.0,
+      "count": 60
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772419157.0,
+      "end_seconds": 1772419167.0,
+      "count": 55
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772419158.0,
+      "end_seconds": 1772419168.0,
+      "count": 43
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772419159.0,
+      "end_seconds": 1772419169.0,
+      "count": 39
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772419160.0,
+      "end_seconds": 1772419170.0,
+      "count": 36
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772419161.0,
+      "end_seconds": 1772419171.0,
+      "count": 31
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772419162.0,
+      "end_seconds": 1772419172.0,
+      "count": 26
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772419163.0,
+      "end_seconds": 1772419173.0,
+      "count": 23
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772508780.0,
+      "end_seconds": 1772508790.0,
+      "count": 32
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772508785.0,
+      "end_seconds": 1772508795.0,
+      "count": 60
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772508786.0,
+      "end_seconds": 1772508796.0,
+      "count": 53
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772508787.0,
+      "end_seconds": 1772508797.0,
+      "count": 46
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772508788.0,
+      "end_seconds": 1772508798.0,
+      "count": 40
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772508789.0,
+      "end_seconds": 1772508799.0,
+      "count": 34
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772508790.0,
+      "end_seconds": 1772508800.0,
+      "count": 29
+    },
+    {
+      "event_type": "exec",
+      "start_seconds": 1772508791.0,
+      "end_seconds": 1772508801.0,
+      "count": 21
+    }
+  ],
+  "burst_lines": [
+    33517,
+    33518,
+    33519,
+    33520,
+    33521,
+    33522,
+    33523,
+    33524,
+    33525,
+    33526,
+    33527,
+    33528,
+    33529,
+    33530,
+    33531,
+    33532,
+    33533,
+    33534,
+    33535,
+    33536,
+    33537,
+    33538,
+    33539,
+    33540,
+    33541,
+    33542,
+    33543,
+    33544,
+    33545,
+    33546,
+    33547,
+    33548,
+    33549,
+    33550,
+    33551,
+    33552,
+    33553,
+    33554,
+    33555,
+    33556,
+    33557,
+    33558,
+    33559,
+    33560,
+    33561,
+    33562,
+    33563,
+    33564,
+    33565,
+    33566,
+    33567,
+    33568,
+    33569,
+    33570,
+    33571,
+    33572,
+    33573,
+    33574,
+    33575,
+    33576,
+    78404,
+    78406,
+    78407,
+    78408,
+    78409,
+    78410,
+    78411,
+    78412,
+    78413,
+    78414,
+    78415,
+    78416,
+    78417,
+    78418,
+    78419,
+    78420,
+    78421,
+    78422,
+    78423,
+    78424,
+    78425,
+    78426,
+    78427,
+    78428,
+    78429,
+    78430,
+    78431,
+    78432,
+    78433,
+    78434,
+    78435,
+    78436,
+    78437,
+    78438,
+    78439,
+    78440,
+    78441,
+    78442,
+    78443,
+    78444,
+    78445,
+    78446,
+    78447,
+    78448,
+    78449,
+    78450,
+    78451,
+    78452,
+    78453,
+    78454,
+    78455,
+    78456,
+    78457,
+    78458,
+    78459,
+    78460,
+    78461,
+    78462,
+    78463,
+    78464,
+    78465,
+    89306,
+    89307,
+    89308,
+    89309,
+    89310,
+    89311,
+    89312,
+    89313,
+    89314,
+    89315,
+    89316,
+    89317,
+    89318,
+    89319,
+    89320,
+    89321,
+    89322,
+    89323,
+    89324,
+    89325,
+    89326,
+    89327,
+    89328,
+    89329,
+    89330,
+    89331,
+    89332,
+    89333,
+    89334,
+    89335,
+    89336,
+    89337,
+    89338,
+    89339,
+    89340,
+    89341,
+    89342,
+    89343,
+    89344,
+    89345,
+    89346,
+    89347,
+    89348,
+    89349,
+    89350,
+    89351,
+    89352,
+    89353,
+    89354,
+    89355,
+    89356,
+    89357,
+    89358,
+    89359,
+    89360,
+    89361,
+    89362,
+    89363,
+    89364,
+    89365
+  ],
+  "signature_hits": [
+    {
+      "line": 7231,
+      "signature": "/tmp/.cache.bin",
+      "position": 44
+    },
+    {
+      "line": 7232,
+      "signature": "/tmp/.cache.bin",
+      "position": 13
+    },
+    {
+      "line": 7233,
+      "signature": "/tmp/.cache.bin",
+      "position": 4
+    },
+    {
+      "line": 29637,
+      "signature": "path=/etc/shadow",
+      "position": 0
+    },
+    {
+      "line": 29638,
+      "signature": "method=sudo-misconfig",
+      "position": 12
+    },
+    {
+      "line": 29639,
+      "signature": "path=/etc/cron.d/backdoor",
+      "position": 0
+    },
+    {
+      "line": 58414,
+      "signature": "/tmp/.cache.bin",
+      "position": 44
+    },
+    {
+      "line": 58415,
+      "signature": "/tmp/.cache.bin",
+      "position": 13
+    },
+    {
+      "line": 58416,
+      "signature": "/tmp/.cache.bin",
+      "position": 4
+    }
+  ],
+  "benchmarks": [
+    {
+      "n": 1000,
+      "samples_seconds": {
+        "frequency": [
+          0.0021702920021198224,
+          0.002334124998014886,
+          0.002180750001571141,
+          0.00216879199797404,
+          0.0021555420025833882
+        ],
+        "burst": [
+          0.00016837499788380228,
+          0.00016825000056996942,
+          0.00016729100025258958,
+          0.0001670419987931382,
+          0.00016633400082355365
+        ],
+        "signature": [
+          0.0050641249981708825,
+          0.0048951669996313285,
+          0.0049337500022375025,
+          0.0049463750001450535,
+          0.0050465829990571365
+        ]
+      },
+      "medians_seconds": {
+        "frequency": 0.0021702920021198224,
+        "burst": 0.00016729100025258958,
+        "signature": 0.0049463750001450535
+      }
+    },
+    {
+      "n": 3000,
+      "samples_seconds": {
+        "frequency": [
+          0.006303957998170517,
+          0.0063362090004375204,
+          0.006271791997278342,
+          0.0063788330007810146,
+          0.006274291001318488
+        ],
+        "burst": [
+          0.0005274169998301659,
+          0.0005114580017107073,
+          0.0005146250005054753,
+          0.0005083750002086163,
+          0.0005081250019429717
+        ],
+        "signature": [
+          0.014916374999302207,
+          0.014896666998538421,
+          0.014834207999228965,
+          0.014941333000024315,
+          0.014996207999502076
+        ]
+      },
+      "medians_seconds": {
+        "frequency": 0.006303957998170517,
+        "burst": 0.0005114580017107073,
+        "signature": 0.014916374999302207
+      }
+    },
+    {
+      "n": 10000,
+      "samples_seconds": {
+        "frequency": [
+          0.02058620800016797,
+          0.020704208000097424,
+          0.020994832997530466,
+          0.02122287499878439,
+          0.02064583399987896
+        ],
+        "burst": [
+          0.0018040420000033919,
+          0.0018204169973614626,
+          0.0018845000013243407,
+          0.001850291999289766,
+          0.0017883340005937498
+        ],
+        "signature": [
+          0.049254041998210596,
+          0.04944650000106776,
+          0.049339625002176035,
+          0.0496301660023164,
+          0.049570249997486826
+        ]
+      },
+      "medians_seconds": {
+        "frequency": 0.020704208000097424,
+        "burst": 0.0018204169973614626,
+        "signature": 0.04944650000106776
+      }
+    },
+    {
+      "n": 30000,
+      "samples_seconds": {
+        "frequency": [
+          0.06174745799944503,
+          0.062014040999201825,
+          0.06199750000087079,
+          0.061918167000840185,
+          0.061971625000296626
+        ],
+        "burst": [
+          0.005480374999024207,
+          0.005444624999654479,
+          0.005464207999466453,
+          0.0054800839970994275,
+          0.0054742089996580034
+        ],
+        "signature": [
+          0.147703292001097,
+          0.14811983300023712,
+          0.1484970829988015,
+          0.1483940830003121,
+          0.14926191600170569
+        ]
+      },
+      "medians_seconds": {
+        "frequency": 0.061971625000296626,
+        "burst": 0.0054742089996580034,
+        "signature": 0.1483940830003121
+      }
+    },
+    {
+      "n": 100000,
+      "samples_seconds": {
+        "frequency": [
+          0.20583395799985738,
+          0.20398970799942617,
+          0.20372850000057952,
+          0.20475870800146367,
+          0.21315108400085592
+        ],
+        "burst": [
+          0.01856479100024444,
+          0.01851383400207851,
+          0.0186260830014362,
+          0.018472457999450853,
+          0.018653457998880185
+        ],
+        "signature": [
+          0.4946081669986597,
+          0.5016072920006991,
+          0.5439701249997597,
+          0.5179369999968912,
+          0.5226834159984719
+        ]
+      },
+      "medians_seconds": {
+        "frequency": 0.20475870800146367,
+        "burst": 0.01856479100024444,
+        "signature": 0.5179369999968912
+      }
+    }
+  ],
+  "metrics": {
+    "burst": {
+      "tp": 180,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.994475138121547,
+      "recall": 1.0,
+      "false_positive_lines": [
+        78404
+      ],
+      "false_negative_lines": []
+    },
+    "signature": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_lines": [],
+      "false_negative_lines": []
+    },
+    "all": {
+      "tp": 189,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9947368421052631,
+      "recall": 1.0,
+      "false_positive_lines": [
+        78404
+      ],
+      "false_negative_lines": []
+    }
+  }
+}
