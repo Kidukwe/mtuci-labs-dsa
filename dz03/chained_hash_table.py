@@ -21,6 +21,14 @@ class ChainedHashTable(Generic[K, V]):
     def __len__(self) -> int:
         return self._size
 
+    @property
+    def capacity(self) -> int:
+        return len(self._buckets)
+
+    @property
+    def load_factor(self) -> float:
+        return self._size / self.capacity
+
     def _index(self, key: K) -> int:
         return self._hash_key(key) % len(self._buckets)
 
@@ -62,6 +70,13 @@ class ChainedHashTable(Generic[K, V]):
             self._append(bucket, key, value)
         else:
             bucket[index] = (key, value)
+
+    def delete(self, key: K) -> None:
+        bucket, index = self._locate(key)
+        if index is None:
+            raise KeyError(key)
+        del bucket[index]
+        self._size -= 1
 
     def setdefault(self, key: K, default: V) -> V:
         bucket, index = self._locate(key)
